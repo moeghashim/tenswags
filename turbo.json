@@ -19,7 +19,8 @@
     "UCP_AGENT_PROFILE_URL",
     "V0_CALLBACK_URL",
     "VERCEL_ENV",
-    "VERCEL_PROJECT_PRODUCTION_URL"
+    "VERCEL_PROJECT_PRODUCTION_URL",
+    "NEXT_PUBLIC_SITE_URL"
   ],
   "tasks": {
     "build": {

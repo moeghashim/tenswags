@@ -31,3 +31,6 @@ A `workers.dev` URL is public by default. Before using any nonpublic catalog dat
 protect the Worker and alternate version URLs with Cloudflare Access and verify
 signed-out requests to the home page and a deep product link cannot reach the app.
 Use an isolated Headless publication and verify that no old-store product appears.
+
+Set `NEXT_PUBLIC_SITE_URL` to the exact protected Worker origin for metadata.
+The preview homepage and llms.txt do not advertise ordering or agent checkout.

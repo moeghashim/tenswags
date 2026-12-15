@@ -1,8 +1,6 @@
 import type { ShopConfig } from "./types";
 
-const defaultUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
-  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : "http://localhost:3000";
+const defaultUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
 export const shopConfig = {
   agent: {
@@ -77,9 +75,8 @@ export const shopConfig = {
     },
   },
   site: {
-    description:
-      "A Storefront Built on Vercel Shop. Agent-ready commerce, powered by Shopify, Next, and Eve.",
-    name: "Vercel Shop",
+    description: "Preview of TenSwags, custom merchandise made to order.",
+    name: "TenSwags",
     url: defaultUrl,
   },
 } satisfies ShopConfig;
