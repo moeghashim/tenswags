@@ -5,8 +5,8 @@ import type { NextConfig } from "next";
 import { shopConfig } from "./lib/config";
 import { withShopConfig } from "./lib/config/server";
 
+// Cache Components are disabled on this preview branch until OpenNext supports staged renders reliably.
 const nextConfig: NextConfig = {
-  cacheComponents: true,
   images: {
     deviceSizes: [1320, 1920],
     imageSizes: [],
@@ -19,7 +19,6 @@ const nextConfig: NextConfig = {
     ],
     unoptimized: !!process.env.V0_CALLBACK_URL,
   },
-  partialPrefetching: true,
   // The `powered-by` header from lib/auth/request.ts already names Next.js.
   poweredByHeader: false,
   reactCompiler: true,

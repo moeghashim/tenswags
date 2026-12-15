@@ -18,7 +18,8 @@ import { botIdProtectedRoutes } from "@/lib/botid";
 import { seedCartData } from "@/lib/cart/server";
 import { shopConfig } from "@/lib/config";
 
-export const ensureStatic = "prefetch";
+// Keep cart data request-scoped on the Workers compatibility branch.
+export const dynamic = "force-dynamic";
 
 export const viewport: Viewport = {
   themeColor: "#ffffff",
