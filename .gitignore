@@ -55,3 +55,8 @@ progress.txt
 
 # opensrc - source code for packages
 opensrc/
+
+# Cloudflare Workers
+.open-next/
+.wrangler/
+.dev.vars*
