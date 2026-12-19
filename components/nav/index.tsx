@@ -1,4 +1,5 @@
 import { PredictiveSearchProvider } from "@shopify/hydrogen/react";
+import Image from "next/image";
 import { Suspense } from "react";
 
 import { Container } from "@/components/ui/container";
@@ -14,7 +15,8 @@ import { SearchModal } from "./search-modal";
 
 export function Nav() {
   const items: MenuItem[] = [
-    { id: "default-nav-shop", items: [], title: "Shop", url: "/collections/all" },
+    { id: "default-nav-ideas", items: [], title: "Merch ideas", url: "/#ideas" },
+    { id: "default-nav-quote", items: [], title: "Plan a quote", url: "/#quote" },
   ];
   return (
     <nav
@@ -25,7 +27,14 @@ export function Nav() {
         <MobileMenu items={items} />
 
         <Link className="flex items-center shrink-0" href="/">
-          <span className="text-xl leading-4">{shopConfig.site.name}</span>
+          <Image
+            alt={shopConfig.site.name}
+            className="h-auto w-36 sm:w-40"
+            height={58}
+            src="/tenswags/logo-primary.svg"
+            unoptimized
+            width={196}
+          />
         </Link>
 
         <QuickLinks items={items} />

@@ -12,26 +12,23 @@ export function GET(): Response {
 
 ${escapeMarkdown(description)}
 
-## Browse
+## Store design preview
 
-- [All products](${url}/collections/all): Browse the complete catalog.
-- [Search](${url}/search): Search products by keyword.
-- [Collections](${url}/collections): Browse products by collection.
+Start a local [quote brief](${url}/#quote) with merch type, quantity, US ZIP and needed-by date. The preview does not submit the brief or confirm a price, proof cutoff, stock, or arrival. It does not place orders or accept payments.
 
-## Agent resources
-
-- [Storefront guide](${url}/llms.txt): When and how to use this storefront.
-- [UCP profile](${url}/.well-known/ucp): Live catalog search, availability, cart, and checkout.
-- [Sitemap](${url}/sitemap.xml): Complete index of storefront content.
+[Explore merch ideas](${url}/#ideas) for event tees, team merchandise and welcome kits. Illustrations are concepts only.
 
 ---
 
 *Locale: ${shopConfig.localization.locale}*`,
     {
-      headers: markdownHeaders({
-        cacheControl: "public, max-age=86400, stale-while-revalidate=604800",
-        pathname: "/",
-      }),
+      headers: {
+        ...markdownHeaders({
+          cacheControl: "private, no-store",
+          pathname: "/",
+        }),
+        "X-Robots-Tag": "noindex, nofollow",
+      },
     },
   );
 }

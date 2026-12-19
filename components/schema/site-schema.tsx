@@ -5,7 +5,7 @@ function buildSiteSchema() {
     {
       "@context": "https://schema.org",
       "@type": "Organization",
-      logo: `${shopConfig.site.url}/icons/icon-512.png`,
+      logo: `${shopConfig.site.url}/tenswags/logo-primary.svg`,
       name: shopConfig.site.name,
       url: shopConfig.site.url,
     },
